@@ -8,11 +8,11 @@ Every actor runs pure HTTP (no headless browsers, no residential proxy fees, `$0
 
 | Actor | What It Extracts | Pay-Per-Event Pricing | Free Plan (`$5/mo`) |
 |---|---|---|---|
-| **[Multi-ATS Jobs Scraper (5 ATS)](https://apify.com/clearfeeddata/multi-ats-public-jobs-feed?fpr=dy207t)** | Unified jobs + disclosed salaries across Workday, Greenhouse (US/EU), Ashby, Lever (US/EU), and SmartRecruiters | `$0.75 / 1,000 jobs` (`$0.52` volume) | ~6,666 jobs |
-| **[Shopify Price Monitor, Catalog & Stock Scraper](https://apify.com/clearfeeddata/shopify-public-catalog-tracker?fpr=dy207t)** | Store & `/collections/{handle}` pricing, `compareAtPrice`, `discountPct`, live stock booleans, and automatic `CATALOG_DIFF` alerts | `$0.40 / 1,000 variants` (`$0.28` volume) | ~12,500 variants |
-| **[Workday Jobs & Multi-Location Scraper](https://apify.com/clearfeeddata/workday-public-jobs-feed?fpr=dy207t)** | Resolves Workday `"N Locations"` placeholders into real city names, ISO `postedDate`, and disclosed salaries | `$1.00 / 1,000 jobs` (`$0.70` volume) | ~5,000 jobs |
-| **[Greenhouse Job Board & Salary Scraper (US & EU)](https://apify.com/clearfeeddata/greenhouse-public-jobs-feed?fpr=dy207t)** | Automatic US → EU 404 failover, `first_published` recency filters, departments, and pay transparency bands | `$0.80 / 1,000 jobs` (`$0.56` volume) | ~6,250 jobs |
-| **[Ashby Startup Jobs & Salary Scraper](https://apify.com/clearfeeddata/ashby-public-jobs-feed?fpr=dy207t)** | Canonical `Remote/Hybrid/On-site`, disclosed startup compensation bands, and direct `applyUrl` | `$0.80 / 1,000 jobs` (`$0.56` volume) | ~6,250 jobs |
+| **[SmartRecruiters, Lever, Workday, Greenhouse, Ashby Jobs Scraper](https://apify.com/clearfeeddata/multi-ats-public-jobs-feed?fpr=dy207t)** | Unified jobs + disclosed salaries across SmartRecruiters, Lever (US/EU), Workday, Greenhouse (US/EU), and Ashby | `$0.75 / 1,000 jobs` (`$0.52` volume) | ~6,666 jobs |
+| **[Shopify Price Drop, Sale Tracker, Discount & Stock Scraper](https://apify.com/clearfeeddata/shopify-public-catalog-tracker?fpr=dy207t)** | Store & `/collections/{handle}` price drops, active sales, `discountPct`, live stock booleans, and automatic `CATALOG_DIFF` alerts | `$0.40 / 1,000 variants` (`$0.28` volume) | ~12,500 variants |
+| **[Workday Jobs & Careers Scraper — Salaries & Real Cities](https://apify.com/clearfeeddata/workday-public-jobs-feed?fpr=dy207t)** | Resolves Workday `"N Locations"` placeholders into real city names, ISO `postedDate`, and disclosed salaries | `$1.00 / 1,000 jobs` (`$0.70` volume) | ~5,000 jobs |
+| **[Greenhouse Jobs & Salary Scraper (US & EU Boards)](https://apify.com/clearfeeddata/greenhouse-public-jobs-feed?fpr=dy207t)** | Automatic US → EU 404 failover, `first_published` recency filters, departments, and pay transparency bands | `$0.80 / 1,000 jobs` (`$0.56` volume) | ~6,250 jobs |
+| **[Ashby Jobs & AI Startup Salary Scraper (AshbyHQ)](https://apify.com/clearfeeddata/ashby-public-jobs-feed?fpr=dy207t)** | Canonical `Remote/Hybrid/On-site`, disclosed startup compensation bands, and direct `applyUrl` | `$0.80 / 1,000 jobs` (`$0.56` volume) | ~6,250 jobs |
 
 ## Quickstarts & Resources
 
